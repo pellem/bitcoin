@@ -55,7 +55,7 @@ struct secure_allocator {
 
 // This is exactly like std::string, but with a custom allocator.
 // TODO: Consider finding a way to make incoming RPC request.params[i] mlock()ed as well
-typedef std::basic_string<char, std::char_traits<char>, secure_allocator<char> > SecureString;
+using SecureString = std::basic_string<char, std::char_traits<char>, secure_allocator<char>>;
 
 template<typename T>
 struct SecureUniqueDeleter {

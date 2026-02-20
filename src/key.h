@@ -20,7 +20,7 @@
  * CPrivKey is a serialized private key, with all parameters included
  * (SIZE bytes)
  */
-typedef std::vector<unsigned char, secure_allocator<unsigned char> > CPrivKey;
+using CPrivKey = std::vector<unsigned char, secure_allocator<unsigned char>>;
 
 /** Size of ECDH shared secrets. */
 constexpr static size_t ECDH_SECRET_SIZE = CSHA256::OUTPUT_SIZE;

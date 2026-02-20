@@ -65,10 +65,10 @@ struct CompareIteratorByHash {
 class CTxMemPoolEntry
 {
 public:
-    typedef std::reference_wrapper<const CTxMemPoolEntry> CTxMemPoolEntryRef;
+    using CTxMemPoolEntryRef = std::reference_wrapper<const CTxMemPoolEntry>;
     // two aliases, should the types ever diverge
-    typedef std::set<CTxMemPoolEntryRef, CompareIteratorByHash> Parents;
-    typedef std::set<CTxMemPoolEntryRef, CompareIteratorByHash> Children;
+    using Parents = std::set<CTxMemPoolEntryRef, CompareIteratorByHash>;
+    using Children = std::set<CTxMemPoolEntryRef, CompareIteratorByHash>;
 
 private:
     const CTransactionRef tx;

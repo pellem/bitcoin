@@ -39,7 +39,7 @@ namespace benchmark {
 
 using ankerl::nanobench::Bench;
 
-typedef std::function<void(Bench&)> BenchFunction;
+using BenchFunction = std::function<void(Bench&)>;
 
 enum PriorityLevel : uint8_t
 {
@@ -65,7 +65,7 @@ struct Args {
 class BenchRunner
 {
     // maps from "name" -> (function, priority_level)
-    typedef std::map<std::string, std::pair<BenchFunction, PriorityLevel>> BenchmarkMap;
+    using BenchmarkMap = std::map<std::string, std::pair<BenchFunction, PriorityLevel>>;
     static BenchmarkMap& benchmarks();
 
 public:

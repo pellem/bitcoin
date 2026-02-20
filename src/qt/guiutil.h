@@ -297,7 +297,7 @@ namespace GUIUtil
         void mouseReleaseEvent(QMouseEvent *event) override;
     };
 
-    typedef ClickableProgressBar ProgressBar;
+    using ProgressBar = ClickableProgressBar;
 
     class ItemDelegate : public QItemDelegate
     {

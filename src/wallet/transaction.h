@@ -146,7 +146,7 @@ struct CachableAmount
 };
 
 
-typedef std::map<std::string, std::string> mapValue_t;
+using mapValue_t = std::map<std::string, std::string>;
 
 
 /** Legacy class used for deserializing vtxPrev for backwards compatibility.

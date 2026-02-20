@@ -96,7 +96,7 @@ static const size_t DEFAULT_MAXSENDBUFFER    = 1 * 1000;
 
 static constexpr bool DEFAULT_V2_TRANSPORT{false};
 
-typedef int64_t NodeId;
+using NodeId = int64_t;
 
 struct AddedNodeParams {
     std::string m_added_node;
